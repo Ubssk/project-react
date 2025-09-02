@@ -1,0 +1,42 @@
+.footer {
+  background-color: #333;
+  color: white;
+  padding: 24px 0;
+}
+
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.footer__content {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.footer-icons {
+  display: flex;
+  gap: 7px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 24px 0;
+  }
+}
+
+@media (max-width: 375px) {
+  .footer {
+    padding: 0;
+  }
+  .footer__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    padding: 24px 0 9px;
+  }
+}

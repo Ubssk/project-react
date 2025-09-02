@@ -1,0 +1,133 @@
+.registration__section {
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+.registration__container {
+  display: flex;
+  justify-content: space-between;
+  gap: 128px;
+}
+
+.registration-form__wrapper {
+  max-width: 360px;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 31px;
+}
+
+.registration-form__input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.registration-input-label {
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.registration-form__radio-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.registration-form__radio-wrapper label {
+  margin-right: 20px;
+  font-size: 11px;
+}
+
+.registration-form__radio {
+  margin-right: 10px;
+}
+
+.password-hint {
+  font-weight: 300;
+  font-size: 13px;
+}
+
+.registration_btn {
+  margin-top: 9px;
+  width: 180px;
+  gap: 20px;
+}
+
+.loyality-program_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  font-weight: 300;
+  font-size: 24px;
+  color: #000000;
+}
+
+.loyality-program-title {
+  text-transform: uppercase;
+}
+
+.loyality-program-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.loyality-program-item {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.registration-form__btn {
+  width: 170px;
+}
+/* Адаптивность */
+@media (max-width: 768px) {
+  .registration__section {
+    padding-top: 40px;
+  }
+
+  .registration__container {
+    display: flex;
+    justify-content: space-between;
+    gap: 22px;
+  }
+
+  .registration-form__wrapper {
+    width: 50%;
+  }
+  .loyality-program_wrapper {
+    width: 50%;
+    font-size: 16px;
+    gap: 22px;
+  }
+
+  .loyality-program-title {
+    margin-bottom: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .registration__section {
+    padding-top: 40px;
+  }
+
+  .registration__container {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .registration-form__wrapper {
+    width: 100%;
+  }
+  .loyality-program_wrapper {
+    width: 100%;
+  }
+
+  .loyality-program-title {
+    margin-bottom: 7px;
+  }
+}
